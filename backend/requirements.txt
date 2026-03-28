@@ -12,7 +12,7 @@ click==8.2.1
 colorama==0.4.6
 ConfigArgParse==1.7.1
 configobj==5.0.9
-cryptography==45.0.4
+cryptography==46.0.6
 decorator==5.2.1
 Deprecated==1.2.18
 Django==3.2.25
